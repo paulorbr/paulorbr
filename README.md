@@ -37,5 +37,5 @@
 ### 📌 Projetos & Publicações Científicas
 
 * **Classificação de Nódulos Pulmonares em Imagens de TC (TCC — PyTorch & Optuna):** Benchmark comparativo entre **ResNet50, InceptionV3, MobileNetV2 e VGG16** nas bases **LUNA16** e **IQ**, com otimização bayesiana de hiperparâmetros (`GPSampler`), 20 repetições independentes por modelo e validação inferencial via **Delineamento em Blocos Casualizados (DBC)**.
-* **Assistente de Legislação Universitária com LMM e RAG (Artigo — Latin.Science):** Pipeline de *Retrieval-Augmented Generation* integrado a Modelos Multimodais para busca semântica e resposta automatizada sobre normas institucionais da Unioeste.
+* **Assistente de Legislação Universitária com LMM e RAG (Artigo — Latin.Science):** Pipeline de *Retrieval-Augmented Generation* integrado a Modelos Multimodais para busca semântica e resposta automatizada sobre normas institucionais da Unioeste. ([Link do Artigo](https://sol.sbc.org.br/index.php/latinoware/article/view/48624))
 * **Revisão Sistemática da Literatura em Visão Computacional Médica (Resumo Expandido — IC Unioeste):** Mapeamento de arquiteturas de CNN aplicadas à detecção e classificação de tumores em tomografias computadorizadas.
